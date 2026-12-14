@@ -3,4 +3,4 @@
 .dt{animation:mv 5s ease-in-out infinite alternate}@keyframes mv{to{transform:translateX(560px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="64"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><text x="4" y="38" class="lb">MISSION FILES</text>
 <line x1="222" y1="33" x2="1080.5" y2="33" stroke="#DFE5EB" stroke-opacity=".35" class="ln"/>
 <g class="dt"><circle cx="222" cy="33" r="3.5" fill="#FF4D61" filter="url(#glow)"/></g>
-<text x="1196" y="38" text-anchor="end" class="rt">06 PROJECTS</text></svg>
+<text x="1196" y="38" text-anchor="end" class="rt">07 PROJECTS</text></svg>
