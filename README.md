@@ -10,10 +10,6 @@ I build AI applications end to end, from training a model to connecting it to sy
 <b>Stack</b> Python · SQL · scikit-learn · TensorFlow · PyTorch · Pandas · FastAPI · Streamlit · LLMs · RAG · Gemini · Cloudflare Workers · Google Apps Script
 </p>
 
-<p align="center">
-<b>Looking for</b> AI Solutions Engineer, AI Application Developer, Integration Engineer, Solutions Architect and AI Product Manager roles, and junior roles in software and AI.
-</p>
-
 <img src="assets/div-projects.svg" width="100%" alt="Mission files, 7 projects">
 
 <p align="center">
