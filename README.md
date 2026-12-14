@@ -19,7 +19,7 @@ I build AI applications end to end, from training a model to connecting it to sy
   <a href="https://github.com/Liran-Martfel/Loan-aprroval-project"><img src="assets/card-loan.svg" width="49%" alt="Loan Approval Prediction"></a>
   <a href="https://github.com/Liran-Martfel/CKILS_Project_08.2026"><img src="assets/card-ckils.svg" width="49%" alt="CKILS"></a>
   <a href="https://liran.martfel.com"><img src="assets/card-site.svg" width="49%" alt="Personal website, liran.martfel.com"></a>
-  <a href="https://github.com/Liran-Martfel/Final-Project"><img src="assets/card-final.svg" width="49%" alt="AI Final Project, RAG with a Word document"></a>
+  <a href="https://github.com/Liran-Martfel/Final-Project"><img src="assets/card-final.svg" width="49%" alt="Restaurant AI Agent, table bookings with n8n notifications"></a>
 </p>
 
 <p align="center">
